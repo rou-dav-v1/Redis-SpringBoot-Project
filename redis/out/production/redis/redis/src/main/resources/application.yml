@@ -1,0 +1,7 @@
+spring:
+  redis:
+    host: host.docker.internal
+    port: 6379
+    password:
+
+  PERSIST_TIME: 2
